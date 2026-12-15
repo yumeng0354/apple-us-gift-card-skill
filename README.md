@@ -1,6 +1,6 @@
 # 不用美国地址：招行万事达储蓄卡买美区 Apple 礼品卡
 
-一份免费的 Claude Skill：用**招商银行万事达储蓄卡 + 自己的中国地址**，在 apple.com 美区官网购买 Apple 电子礼品卡（Gift Card by Email），再兑换到美区 Apple ID。
+一份免费的 Agent Skill：用**招商银行万事达储蓄卡 + 自己的中国地址**，在 apple.com 美区官网购买 Apple 电子礼品卡（Gift Card by Email），再兑换到美区 Apple ID。
 
 <img src="images/cover.jpg" width="360">
 
