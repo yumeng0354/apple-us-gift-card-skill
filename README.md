@@ -16,7 +16,7 @@
 
 ## 怎么用
 
-- **在 Claude 里用**：把 `SKILL.md` 添加为 Skill，或者直接把它的内容发给 Claude，让它一步步带你操作。
+- **在 Agent 里用**：把 `SKILL.md` 添加为 Skill，或者直接把它的内容发给 Agent，让它一步步带你操作。
 - **自己看**：直接打开 [SKILL.md](SKILL.md) 照着做。
 
 ## 图解
